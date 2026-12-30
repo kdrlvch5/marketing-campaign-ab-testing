@@ -152,22 +152,19 @@ With only 2.5% buyers, accuracy is misleading: predicting "no purchase" for ever
 
 ```
 ├── README.md
+├── 01_ab_test_analysis.ipynb   # full analysis (Python)
+├── 01_create_table.sql         # PostgreSQL: table and primary key
+├── 02_data_checks.sql          # PostgreSQL: data quality checks and conversion by group
+├── ab_test_carousel.pdf        # 10-slide summary
 ├── requirements.txt
-├── notebooks/
-│   └── 01_ab_test_analysis.ipynb   # full analysis
-├── sql/
-│   ├── 01_create_table.sql         # table and primary key
-│   └── 02_data_checks.sql          # data quality checks and conversion by group
-├── images/                         # charts used in this README
-├── presentation/
-│   └── ab_test_carousel.pdf        # 10-slide summary
-└── data/
-    └── README.md                   # how to get the dataset
+└── images/                     # charts used in this README
 ```
+
+The dataset is not included because of its size.
 
 ## How to reproduce
 
 1. Download `marketing_AB.csv` from [Kaggle](https://www.kaggle.com/datasets/faviovaz/marketing-ab-testing).
-2. Put it in the `notebooks/` folder, next to the notebook.
+2. Put it in the same folder as the notebook.
 3. Install the dependencies: `pip install -r requirements.txt`
-4. Open `notebooks/01_ab_test_analysis.ipynb` and run all cells.
+4. Open `01_ab_test_analysis.ipynb` and run all cells.
